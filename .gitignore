@@ -1,0 +1,24 @@
+# CLion
+.idea/
+
+# CMake
+cmake-build-*/
+
+# Visual Studio
+x64/
+Debug/
+Release/
+
+# Ejecutables
+*.exe
+
+# Objetos
+*.obj
+
+# Debug symbols
+*.pdb
+*.ilk
+*.idb
+
+# Logs
+*.log
